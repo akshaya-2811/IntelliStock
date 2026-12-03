@@ -1,0 +1,14 @@
+**/node_modules/
+**/dist/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/target/
+**/.env
+**/.env.*
+!**/.env.example
+*.log
+*.class
+.idea/
+.vscode/
